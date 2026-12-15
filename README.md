@@ -29,3 +29,18 @@ Aspiring Cybersecurity Analyst completing the Google Cybersecurity Professional 
 * **LinkedIn:** [Michael Winton](https://www.linkedin.com/in/michael-winton-438a513a5/)
 * **Portfolio:** *Coming Soon*
 * **Email:** michael.winton81@gmail.com
+## 🏆 TryHackMe Progress & Badges
+
+[![TryHackMe Badge](https://amazonaws.com)](https://tryhackme.com)
+
+### Completed Rooms & Write-Ups
+* **[Linux Fundamentals Part 1–3](https://tryhackme.com)** — CLI navigation, file permissions, and log inspection
+* **[Intro to Logs](https://tryhackme.com)** — Log identification, RegEx filtering, and CyberChef analysis
+* **[Wireshark: The Basics](https://tryhackme.com)** — Packet dissection and traffic filtering (ARP, ICMP, TCP, DNS, HTTP/S)
+* **[Splunk: Basics](https://tryhackme.com)** — SIEM navigation, alert investigation, and *Boss of the SOC* simulation
+* **[Windows Forensics 1 & 2](https://tryhackme.com)** — Registry hive exploration, UAC, and FAT/NTFS artifact recovery
+## 🏆 TryHackMe Profile & Badges
+
+[![Michael Winton's TryHackMe Badge](https://amazonaws.com)](https://tryhackme.com/p/michael.winton81)
+
+* **Public Profile:** [View My Completed Rooms & Badges](https://tryhackme.com/p/michael.winton81)
