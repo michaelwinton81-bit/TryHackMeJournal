@@ -20,7 +20,7 @@ Aspiring Cybersecurity Analyst completing the Google Cybersecurity Professional 
 • Log Investigation (TryHackMe): Parsed system logs using command-line utilities, RegEx, and CyberChef.
 • OS & Digital Forensics (TryHackMe): Practiced Linux file permissions and CLI administration alongside Windows registry hive exploration and file recovery.
 • Google Cybersecurity Capstone Projects: Conducted simulated security audits, analyzed vulnerable systems, and documented incident response workflows.
-
+• Windows Fundamentals rooms 1&2 (TryHackMe)
 🎓 Education & Certifications
 
 • Google Cybersecurity Professional Certificate — Merit America (Expected 03/2027)
