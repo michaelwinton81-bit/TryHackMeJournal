@@ -11,7 +11,8 @@ Aspiring Cybersecurity Analyst completing the Google Cybersecurity Professional 
 • Operating Systems & Forensics: Linux, Windows (Registry, UAC, FAT/NTFS)
 • Scripting & Databases: Python, SQL (BigQuery)
 • Security Practices: Threat Analysis, Vulnerability Assessment, Incident Handling, HIPAA Compliance
-• WIRESHARK 101 
+• WIRESHARK 101, WIRESHARK Basics
+
 🧪 Hands-On Labs & Projects
 
 • SIEM & Incident Handling (TryHackMe): Investigated security alerts and completed the Boss of the SOC simulation using Splunk.
